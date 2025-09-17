@@ -1,7 +1,7 @@
 <h1> ⭐ Menu </h1>
     <ul>
-        <li><a href="https://github.com/rbgus2002/be-was/wiki/test"> 🏠 Home</a> </li>
-        <li><a href="https://github.com/rbgus2002/be-was/wiki/test"> 💡 Design</a> </li>
+        <li><a href="https://github.com/TeamCOZI/Spacial-Delivery/wiki/Home"> 🏠 Home</a> </li>
+        <li><a href="https://github.com/TeamCOZI/Spacial-Delivery/wiki/Design"> 💡 Design</a> </li>
         <li><a href="https://github.com/rbgus2002/be-was/wiki/test"> 🧑‍💻 Dev</a> </li>
         <li><a href="https://github.com/rbgus2002/be-was/wiki/test"> ✅ TDL</a> </li>
         <li><a href="https://github.com/rbgus2002/be-was/wiki/test"> ⚠️ Issue</a> </li>
