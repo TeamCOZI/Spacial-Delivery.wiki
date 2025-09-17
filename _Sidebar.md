@@ -9,12 +9,17 @@
         <li><a href="https://github.com/rbgus2002/be-was/wiki/test"> 🌊 Meeting</a> </li>
     </ul>
 
-<h1> 🤡 Test2 </h1>
+<h1> 🤡 TDL </h1>
     <details>
         <summary>
-            🤖 토글~
+            🤖 정호~
         </summary>
         <ul>
-            <li><a href="https://lucas.codesquad.kr/main/">토글 tmp</a></li>
+            <li><a href="https://lucas.codesquad.kr/main/">정호 tmp</a></li>
+        <summary>
+            🤖 한수~
+        </summary>
+        <ul>
+            <li><a href="https://lucas.codesquad.kr/main/">한수= tmp</a></li>
         </ul>
     </details>
