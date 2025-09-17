@@ -1,25 +1,25 @@
-<h1> 🦷 Menu </h1>
+<h1> ⭐ Menu </h1>
     <ul>
-        <li><a href="https://github.com/rbgus2002/be-was/wiki/test"> 🦗 Home</a> </li>
-        <li><a href="https://github.com/rbgus2002/be-was/wiki/test"> 🍺 Design</a> </li>
-        <li><a href="https://github.com/rbgus2002/be-was/wiki/test"> 🪖 Dev</a> </li>
-        <li><a href="https://github.com/rbgus2002/be-was/wiki/test"> 🐜 TDL</a> </li>
-        <li><a href="https://github.com/rbgus2002/be-was/wiki/test"> 🌚 Issue</a> </li>
-        <li><a href="https://github.com/rbgus2002/be-was/wiki/test"> 🌊 Brainstorming</a> </li>
-        <li><a href="https://github.com/rbgus2002/be-was/wiki/test"> 🌊 Meeting</a> </li>
+        <li><a href="https://github.com/rbgus2002/be-was/wiki/test"> 🏠 Home</a> </li>
+        <li><a href="https://github.com/rbgus2002/be-was/wiki/test"> 💡 Design</a> </li>
+        <li><a href="https://github.com/rbgus2002/be-was/wiki/test"> 🧑‍💻 Dev</a> </li>
+        <li><a href="https://github.com/rbgus2002/be-was/wiki/test"> ✅ TDL</a> </li>
+        <li><a href="https://github.com/rbgus2002/be-was/wiki/test"> ⚠️ Issue</a> </li>
+        <li><a href="https://github.com/rbgus2002/be-was/wiki/test"> 🧠 Brainstorming</a> </li>
+        <li><a href="https://github.com/rbgus2002/be-was/wiki/test"> 💬 Meeting</a> </li>
     </ul>
 
-<h1> 🤡 TDL </h1>
+<h1> ✅ TDL </h1>
     <details>
         <summary>
-            🤖 정호
+            🧑‍💻 정호
         </summary>
         <ul>
             <li><a href="https://lucas.codesquad.kr/main/">정호</a></li>
     </details>
     <details>
         <summary>
-            🤖 한수
+            💡 한수
         </summary>
         <ul>
             <li><a href="https://lucas.codesquad.kr/main/">한수</a></li>
