@@ -16,10 +16,5 @@
         </summary>
         <ul>
             <li><a href="https://lucas.codesquad.kr/main/">정호 tmp</a></li>
-        <summary>
-            🤖 한수~
-        </summary>
-        <ul>
-            <li><a href="https://lucas.codesquad.kr/main/">한수= tmp</a></li>
         </ul>
     </details>
