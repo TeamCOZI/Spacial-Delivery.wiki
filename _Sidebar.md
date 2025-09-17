@@ -17,4 +17,10 @@
         <ul>
             <li><a href="https://lucas.codesquad.kr/main/">정호</a></li>
         </ul>
+        <summary>
+            🤖 한수~
+        </summary>
+        <ul>
+            <li><a href="https://lucas.codesquad.kr/main/">한수</a></li>
+        </ul>
     </details>
