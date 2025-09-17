@@ -15,6 +15,6 @@
             🤖 정호~
         </summary>
         <ul>
-            <li><a href="https://lucas.codesquad.kr/main/">정호 tmp</a></li>
+            <li><a href="https://lucas.codesquad.kr/main/">정호</a></li>
         </ul>
     </details>
