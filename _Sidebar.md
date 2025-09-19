@@ -15,7 +15,7 @@
             🧑‍💻 정호
         </summary>
         <ul>
-            <li><a href="https://lucas.codesquad.kr/main/">정호</a></li>
+            <li><a href="https://github.com/TeamCOZI/Spacial-Delivery/wiki/%E2%9C%85-%EC%A0%95%ED%98%B8">정호</a></li>
     </details>
     <details>
         <summary>
