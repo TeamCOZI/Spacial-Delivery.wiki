@@ -22,5 +22,5 @@
             💡 한수
         </summary>
         <ul>
-            <li><a href="https://lucas.codesquad.kr/main/">한수</a></li>
+            <li><a href="https://github.com/TeamCOZI/Spacial-Delivery/wiki/%E2%9C%85-%ED%95%9C%EC%88%98">한수</a></li>
     </details>
