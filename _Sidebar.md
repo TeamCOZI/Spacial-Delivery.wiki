@@ -8,19 +8,3 @@
         <li><a href="https://github.com/TeamCOZI/Spacial-Delivery/wiki/%F0%9F%A7%A0-Brainstorming"> 🧠 Brainstorming</a> </li>
         <li><a href="https://github.com/TeamCOZI/Spacial-Delivery/wiki/%F0%9F%92%AC-Meeting"> 💬 Meeting</a> </li>
     </ul>
-
-<h1> ✅ TDL </h1>
-    <details>
-        <summary>
-            🧑‍💻 정호
-        </summary>
-        <ul>
-            <li><a href="https://github.com/orgs/TeamCOZI/projects/2/views/6">정호</a></li>
-    </details>
-    <details>
-        <summary>
-            💡 한수
-        </summary>
-        <ul>
-            <li><a href="https://github.com/orgs/TeamCOZI/projects/2/views/6">한수</a></li>
-    </details>
