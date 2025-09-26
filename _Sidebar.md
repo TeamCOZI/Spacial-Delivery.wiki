@@ -15,12 +15,12 @@
             🧑‍💻 정호
         </summary>
         <ul>
-            <li><a href="https://github.com/TeamCOZI/Spacial-Delivery/wiki/%E2%9C%85-%EC%A0%95%ED%98%B8">정호</a></li>
+            <li><a href="https://github.com/orgs/TeamCOZI/projects/2/views/6">정호</a></li>
     </details>
     <details>
         <summary>
             💡 한수
         </summary>
         <ul>
-            <li><a href="https://github.com/TeamCOZI/Spacial-Delivery/wiki/%E2%9C%85-%ED%95%9C%EC%88%98">한수</a></li>
+            <li><a href="https://github.com/orgs/TeamCOZI/projects/2/views/6">한수</a></li>
     </details>
