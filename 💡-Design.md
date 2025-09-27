@@ -7,7 +7,7 @@
 <br/><br/>
 
 ## System
-|  [천체](https://github.com/TeamCOZI/Spacial-Delivery/wiki/%F0%9F%92%A1%EC%B2%9C%EC%B2%B4)  |  인공물  |  주기  |  배송  |  자원  | 인카운터 |
+|  [천체](https://github.com/TeamCOZI/Spacial-Delivery/wiki/%F0%9F%92%A1%EC%B2%9C%EC%B2%B4)  |  [인공물](https://github.com/TeamCOZI/Spacial-Delivery/wiki/%F0%9F%92%A1-%EC%9D%B8%EA%B3%B5%EB%AC%BC)  |  주기  |  배송  |  자원  | 인카운터 |
 | :---: | :---: | :---: | :---: | :---: | :---: |
 | [대형 천체](https://github.com/TeamCOZI/Spacial-Delivery/wiki/%F0%9F%92%A1%EC%B2%9C%EC%B2%B4#%EB%8C%80%ED%98%95-%EC%B2%9C%EC%B2%B4) | 우주선 | 공전 주기 | 배송 경로 | 일반 자원 | 행성 인카운터 |
 | [중형 천체](https://github.com/TeamCOZI/Spacial-Delivery/wiki/%F0%9F%92%A1%EC%B2%9C%EC%B2%B4#%EC%A4%91%ED%98%95-%EC%B2%9C%EC%B2%B4) | 인공 위성 | 노선 주기 | 배송 노선 | 희귀 자원 | 항성 인카운터 |
