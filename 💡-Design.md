@@ -13,7 +13,7 @@
 | [중형 천체](https://github.com/TeamCOZI/Spacial-Delivery/wiki/%F0%9F%92%A1%EC%B2%9C%EC%B2%B4#%EC%A4%91%ED%98%95-%EC%B2%9C%EC%B2%B4) | 인공 위성 | 노선 주기 | 배송 노선 | 희귀 자원 | 항성 인카운터 |
 | [소형 천체](https://github.com/TeamCOZI/Spacial-Delivery/wiki/%F0%9F%92%A1%EC%B2%9C%EC%B2%B4#%EC%86%8C%ED%98%95-%EC%B2%9C%EC%B2%B4) |  |  | 배송망 |  |  |
 | [초소형 천체](https://github.com/TeamCOZI/Spacial-Delivery/wiki/%F0%9F%92%A1%EC%B2%9C%EC%B2%B4#%EC%B4%88%EC%86%8C%ED%98%95-%EC%B2%9C%EC%B2%B4) |  |  | 배송품 |  |  |
-| [특수 천체](https://github.com/TeamCOZI/Spacial-Delivery/wiki/%F0%9F%92%A1%EC%B2%9C%EC%B2%B4#%EC%B4%88%EC%86%8C%ED%98%95-%EC%B2%9C%EC%B2%B4) |  |  | 배송품 |  |  |
+| [특수 천체](https://github.com/TeamCOZI/Spacial-Delivery/wiki/%F0%9F%92%A1%EC%B2%9C%EC%B2%B4#%ED%8A%B9%EC%88%98-%EC%B2%9C%EC%B2%B4) |  |  | 배송품 |  |  |
 
 <br/><br/>
 
