@@ -9,10 +9,10 @@
 ## System
 |  [천체](https://github.com/TeamCOZI/Spacial-Delivery/wiki/%F0%9F%92%A1%EC%B2%9C%EC%B2%B4)  |  [인공물](https://github.com/TeamCOZI/Spacial-Delivery/wiki/%F0%9F%92%A1-%EC%9D%B8%EA%B3%B5%EB%AC%BC)  |  [주기](https://github.com/TeamCOZI/Spacial-Delivery/wiki/%F0%9F%92%A1%EC%A3%BC%EA%B8%B0)  |  [배송](https://github.com/TeamCOZI/Spacial-Delivery/wiki/%F0%9F%92%A1%EB%B0%B0%EC%86%A1)  |  자원  | 인카운터 |
 | :---: | :---: | :---: | :---: | :---: | :---: |
-| [대형 천체](https://github.com/TeamCOZI/Spacial-Delivery/wiki/%F0%9F%92%A1%EC%B2%9C%EC%B2%B4#%EB%8C%80%ED%98%95-%EC%B2%9C%EC%B2%B4) | 우주선 | [공전 주기](https://github.com/TeamCOZI/Spacial-Delivery/wiki/%F0%9F%92%A1%EC%A3%BC%EA%B8%B0#%EA%B3%B5%EC%A0%84-%EC%A3%BC%EA%B8%B0) | 배송 경로 | 일반 자원 | 행성 인카운터 |
-| [중형 천체](https://github.com/TeamCOZI/Spacial-Delivery/wiki/%F0%9F%92%A1%EC%B2%9C%EC%B2%B4#%EC%A4%91%ED%98%95-%EC%B2%9C%EC%B2%B4) | 인공 위성 | [노선 주기](https://github.com/TeamCOZI/Spacial-Delivery/wiki/%F0%9F%92%A1%EC%A3%BC%EA%B8%B0#%EB%85%B8%EC%84%A0-%EC%A3%BC%EA%B8%B0) | 배송 노선 | 희귀 자원 | 항성 인카운터 |
-| [소형 천체](https://github.com/TeamCOZI/Spacial-Delivery/wiki/%F0%9F%92%A1%EC%B2%9C%EC%B2%B4#%EC%86%8C%ED%98%95-%EC%B2%9C%EC%B2%B4) |  | | 배송망 |  |  |
-| [초소형 천체](https://github.com/TeamCOZI/Spacial-Delivery/wiki/%F0%9F%92%A1%EC%B2%9C%EC%B2%B4#%EC%B4%88%EC%86%8C%ED%98%95-%EC%B2%9C%EC%B2%B4) |  |  | 배송품 |  |  |
+| [대형 천체](https://github.com/TeamCOZI/Spacial-Delivery/wiki/%F0%9F%92%A1%EC%B2%9C%EC%B2%B4#%EB%8C%80%ED%98%95-%EC%B2%9C%EC%B2%B4) | 우주선 | [공전 주기](https://github.com/TeamCOZI/Spacial-Delivery/wiki/%F0%9F%92%A1%EC%A3%BC%EA%B8%B0#%EA%B3%B5%EC%A0%84-%EC%A3%BC%EA%B8%B0) | [배송 경로](https://github.com/TeamCOZI/Spacial-Delivery/wiki/%F0%9F%92%A1%EB%B0%B0%EC%86%A1#%EB%B0%B0%EC%86%A1-%EA%B2%BD%EB%A1%9C) | 일반 자원 | 행성 인카운터 |
+| [중형 천체](https://github.com/TeamCOZI/Spacial-Delivery/wiki/%F0%9F%92%A1%EC%B2%9C%EC%B2%B4#%EC%A4%91%ED%98%95-%EC%B2%9C%EC%B2%B4) | 인공 위성 | [노선 주기](https://github.com/TeamCOZI/Spacial-Delivery/wiki/%F0%9F%92%A1%EC%A3%BC%EA%B8%B0#%EB%85%B8%EC%84%A0-%EC%A3%BC%EA%B8%B0) | [배송망](https://github.com/TeamCOZI/Spacial-Delivery/wiki/%F0%9F%92%A1%EB%B0%B0%EC%86%A1#%EB%B0%B0%EC%86%A1%EB%A7%9D) | 희귀 자원 | 항성 인카운터 |
+| [소형 천체](https://github.com/TeamCOZI/Spacial-Delivery/wiki/%F0%9F%92%A1%EC%B2%9C%EC%B2%B4#%EC%86%8C%ED%98%95-%EC%B2%9C%EC%B2%B4) |  | | [배송품](https://github.com/TeamCOZI/Spacial-Delivery/wiki/%F0%9F%92%A1%EB%B0%B0%EC%86%A1#%EB%B0%B0%EC%86%A1%EB%A7%9D) |  |  |
+| [초소형 천체](https://github.com/TeamCOZI/Spacial-Delivery/wiki/%F0%9F%92%A1%EC%B2%9C%EC%B2%B4#%EC%B4%88%EC%86%8C%ED%98%95-%EC%B2%9C%EC%B2%B4) |  |  |  |  |  |
 | [특수 천체](https://github.com/TeamCOZI/Spacial-Delivery/wiki/%F0%9F%92%A1%EC%B2%9C%EC%B2%B4#%ED%8A%B9%EC%88%98-%EC%B2%9C%EC%B2%B4) |  |  |  |  |  |
 
 <br/><br/>
