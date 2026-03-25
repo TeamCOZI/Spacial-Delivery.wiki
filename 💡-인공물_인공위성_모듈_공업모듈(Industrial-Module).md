@@ -1,4 +1,4 @@
-공업모듈은 아이템을 필요한 형태로 가공하는 모듈이다.
+공업모듈(Industrial Module)은 아이템을 필요한 형태로 가공하는 모듈이다.
 
 <img width="480" height="269" alt="image" src="https://github.com/user-attachments/assets/b88f9739-8195-4d34-9632-f2f76231b438" />
 
