@@ -1,4 +1,4 @@
-**인공물**은 플레이어가 생산, 설치, 조작할 수 있는 오브젝트를 뜻한다.
+**인공물(Artifact)**은 플레이어가 생산, 설치, 조작할 수 있는 오브젝트를 뜻한다.
 
 <img width="777" height="355" alt="image" src="https://github.com/user-attachments/assets/312e3745-e75b-4282-82e4-8b62a7ca865d" />
 
