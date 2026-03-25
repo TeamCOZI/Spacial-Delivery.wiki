@@ -105,9 +105,10 @@
 <br>
 
 ### 아이템 가공
-- 아이템 가공은 다음 4가지 조건을 충족해야 함
+- 아이템 가공은 다음 5가지 조건을 충족해야 함
   - ProcessRecipe가 선택되었을 것
   - ProcessRecipe에 맞게 InputCapacity 내에 아이템이 삽입되었을 것
+  - OutputCapacity 내에 결과물을 저장할 수 있는 여유공간이 있을 것
   - 코어 전력소의 PowerCapacity가 0이 아닐 것
   - 해당 모듈의 OnOffSwitch가 1일 것
 - 가공 시작 시 InputCapacity 내의 재료 아이템을 삭제함
