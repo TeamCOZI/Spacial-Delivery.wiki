@@ -3,7 +3,7 @@
 <img width="777" height="355" alt="image" src="https://github.com/user-attachments/assets/312e3745-e75b-4282-82e4-8b62a7ca865d" />
 
 
-| [인공위성]https://github.com/TeamCOZI/Spacial-Delivery/wiki/%F0%9F%92%A1-%EC%9D%B8%EA%B3%B5%EB%AC%BC_%EC%9D%B8%EA%B3%B5%EC%9C%84%EC%84%B1(Artificial-Satellite) | 설비 |
+| [인공위성](https://github.com/TeamCOZI/Spacial-Delivery/wiki/%F0%9F%92%A1-%EC%9D%B8%EA%B3%B5%EB%AC%BC_%EC%9D%B8%EA%B3%B5%EC%9C%84%EC%84%B1(Artificial-Satellite)) | 설비 |
 | :-------------: | :-------------: |
 | [모듈](https://github.com/TeamCOZI/Spacial-Delivery/wiki/%F0%9F%92%A1-%EC%9D%B8%EA%B3%B5%EB%AC%BC_%EC%9D%B8%EA%B3%B5%EC%9C%84%EC%84%B1_%EB%AA%A8%EB%93%88) | 개척 설비  |
 | [코어](https://github.com/TeamCOZI/Spacial-Delivery/wiki/%F0%9F%92%A1-%EC%9D%B8%EA%B3%B5%EB%AC%BC_%EC%9D%B8%EA%B3%B5%EC%9C%84%EC%84%B1_%EC%BD%94%EC%96%B4) | 우주설비  |
