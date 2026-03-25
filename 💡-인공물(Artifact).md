@@ -8,7 +8,7 @@
 | [모듈](https://github.com/TeamCOZI/Spacial-Delivery/wiki/%F0%9F%92%A1-%EC%9D%B8%EA%B3%B5%EB%AC%BC_%EC%9D%B8%EA%B3%B5%EC%9C%84%EC%84%B1_%EB%AA%A8%EB%93%88(Module)) | 개척 설비  |
 | [코어](https://github.com/TeamCOZI/Spacial-Delivery/wiki/%F0%9F%92%A1-%EC%9D%B8%EA%B3%B5%EB%AC%BC_%EC%9D%B8%EA%B3%B5%EC%9C%84%EC%84%B1_%EC%BD%94%EC%96%B4(Core)) | 우주설비  |
 | [코어 정거장](https://github.com/TeamCOZI/Spacial-Delivery/wiki/%F0%9F%92%A1-%EC%9D%B8%EA%B3%B5%EB%AC%BC_%EC%9D%B8%EA%B3%B5%EC%9C%84%EC%84%B1_%EC%BD%94%EC%96%B4-%EC%A0%95%EA%B1%B0%EC%9E%A5(Core-Station)) |  |
-| [코어 엘리베이터](https://github.com/TeamCOZI/Spacial-Delivery/wiki/%F0%9F%92%A1-%EC%9D%B8%EA%B3%B5%EB%AC%BC_%EC%9D%B8%EA%B3%B5%EC%9C%84%EC%84%B1_%EC%BD%94%EC%96%B4-%EC%97%98%EB%A6%AC%EB%B2%A0%EC%9D%B4%ED%84%B0) |  |
+| [코어 엘리베이터](https://github.com/TeamCOZI/Spacial-Delivery/wiki/%F0%9F%92%A1-%EC%9D%B8%EA%B3%B5%EB%AC%BC_%EC%9D%B8%EA%B3%B5%EC%9C%84%EC%84%B1_%EC%BD%94%EC%96%B4-%EC%97%98%EB%A6%AC%EB%B2%A0%EC%9D%B4%ED%84%B0(Core-Elevator)) |  |
 
 - 인공물(Artifact) : 플레이어가 생산, 설치, 조작할 수 있는 오브젝트
 - 인공위성(Artificial Satellite) : 천체 주위를 공전하며 자원 가공, 우주선 발사, 노선 관리 등의 역할을 수행하는 공장
