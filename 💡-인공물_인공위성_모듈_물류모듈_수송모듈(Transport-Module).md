@@ -52,6 +52,7 @@
 - Durability : 50
 
 **모듈 변수**
+- Color : 199, 178, 153, 255
 - PowerConsumption : 1
 - PowerGeneration : 0
 - PowerCapacity : 0
@@ -83,6 +84,7 @@
 - Durability : 50
 
 **모듈 변수**
+- Color : 199, 178, 153, 255
 - PowerConsumption : 2
 - PowerGeneration : 0
 - PowerCapacity : 0
@@ -121,6 +123,7 @@
 - Durability : 50
 
 **모듈 변수**
+- Color : 199, 178, 153, 255
 - PowerConsumption : 2
 - PowerGeneration : 0
 - PowerCapacity : 0
@@ -159,6 +162,7 @@
 - Durability : 50
 
 **모듈 변수**
+- Color : 199, 178, 153, 255
 - PowerConsumption : 2
 - PowerGeneration : 0
 - PowerCapacity : 0
@@ -194,6 +198,7 @@
 - Durability : 50
 
 **모듈 변수**
+- Color : 199, 178, 153, 255
 - PowerConsumption : 2
 - PowerGeneration : 0
 - PowerCapacity : 0
