@@ -89,4 +89,5 @@
   - 전력모듈의 DockingPort는 InputPort와 OutputPort, NeutralPort로 나뉨
   - InputPort는 OutputPort와, OutputPort는 InputPort와 연결 가능함
   - NeutralPort는 모든 종류의 DockingPort와 연결할 수 있지만, 아이템 교환(전송/수신)이 불가함
+  - NeutralPort는 다른 모듈과 수송관 없이 바로 연결할 수 있음
   - 전력모듈이 코어와 연결(사이에 다른 모듈이 있어도 됨)될 경우 소비전력/생산전력/예비전력이 코어 전력소에 포함됨
