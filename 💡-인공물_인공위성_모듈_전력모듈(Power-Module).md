@@ -82,10 +82,6 @@
 
 <br><br>
 
-## 전력 모듈 변수
-- PowerGenConsumption : 전력 생산을 위해 투입되는 재료(Default : Liquid Nitain 1)
-- GenerationTime : 재료를 소모하여 전력을 생산하는 시간(Default : 10sec)
-
 ## 전력 모듈 기능
 
 ### 모듈 연결
@@ -93,3 +89,4 @@
   - 전력모듈의 DockingPort는 InputPort와 OutputPort, NeutralPort로 나뉨
   - InputPort는 OutputPort와, OutputPort는 InputPort와 연결 가능함
   - NeutralPort는 모든 종류의 DockingPort와 연결할 수 있음
+  - 전력모듈이 코어와 연결(사이에 다른 모듈이 있어도 됨)될 경우 소비전력/생산전력/예비전력이 코어 전력소에 포함됨
