@@ -3,11 +3,11 @@
 <img width="480" height="335" alt="image" src="https://github.com/user-attachments/assets/89469e1f-23ef-47d9-910f-dc737f05eda5" />
 
 개별 전력모듈에 대한 열람은 하단 문서를 참고
-| 발전모듈 | 관리모듈 |
-| :---: | :---: |
-| 니테인 발전기 | 배터리 |
-| 항성 전지판 | 전압 조절기 |
-| 항성 터빈 |  |
+| [발전모듈](https://github.com/TeamCOZI/Spacial-Delivery/wiki/%F0%9F%92%A1-%EC%9D%B8%EA%B3%B5%EB%AC%BC_%EC%9D%B8%EA%B3%B5%EC%9C%84%EC%84%B1_%EB%AA%A8%EB%93%88_%EC%A0%84%EB%A0%A5%EB%AA%A8%EB%93%88_%EB%B0%9C%EC%A0%84%EB%AA%A8%EB%93%88) |
+| :---: |
+| [니테인 발전기](https://github.com/TeamCOZI/Spacial-Delivery/wiki/%F0%9F%92%A1-%EC%9D%B8%EA%B3%B5%EB%AC%BC_%EC%9D%B8%EA%B3%B5%EC%9C%84%EC%84%B1_%EB%AA%A8%EB%93%88_%EC%A0%84%EB%A0%A5%EB%AA%A8%EB%93%88_%EB%B0%9C%EC%A0%84%EB%AA%A8%EB%93%88#%EB%8B%88%ED%85%8C%EC%9D%B8-%EB%B0%9C%EC%A0%84%EA%B8%B0nitain-generator) |
+| [항성 전지판](https://github.com/TeamCOZI/Spacial-Delivery/wiki/%F0%9F%92%A1-%EC%9D%B8%EA%B3%B5%EB%AC%BC_%EC%9D%B8%EA%B3%B5%EC%9C%84%EC%84%B1_%EB%AA%A8%EB%93%88_%EC%A0%84%EB%A0%A5%EB%AA%A8%EB%93%88_%EB%B0%9C%EC%A0%84%EB%AA%A8%EB%93%88#%ED%95%AD%EC%84%B1-%EC%A0%84%EC%A7%80%ED%8C%90solar-panel) |
+| [항성 터빈](https://github.com/TeamCOZI/Spacial-Delivery/wiki/%F0%9F%92%A1-%EC%9D%B8%EA%B3%B5%EB%AC%BC_%EC%9D%B8%EA%B3%B5%EC%9C%84%EC%84%B1_%EB%AA%A8%EB%93%88_%EC%A0%84%EB%A0%A5%EB%AA%A8%EB%93%88_%EB%B0%9C%EC%A0%84%EB%AA%A8%EB%93%88#%ED%95%AD%EC%84%B1-%ED%84%B0%EB%B9%88solar-turbine) |
 
 <br><br>
 
