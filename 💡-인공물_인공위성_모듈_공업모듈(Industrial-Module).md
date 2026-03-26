@@ -52,6 +52,7 @@
 <summary>모듈 변수</summary>
 <div markdown="1">
 
+- Color : 모듈을 구분하는 색상(Default : 0, 0, 0, 255)
 - PowerConsumption : 초당 소모하는 전력량(Default : 10)
 - PowerGeneration : 초당 생산하는 전력량(Default : 100)
 - PowerCapacity : 전력을 저장할 수 있는 최대량(Default : 1000)
