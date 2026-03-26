@@ -3,7 +3,7 @@
 <img width="480" height="335" alt="image" src="https://github.com/user-attachments/assets/89469e1f-23ef-47d9-910f-dc737f05eda5" />
 
 개별 전력모듈에 대한 열람은 하단 문서를 참고
-| 1 | 2 |
+| 발전모듈 | 관리모듈 |
 | :---: | :---: |
 | 니테인 발전기 | 배터리 |
 | 항성 전지판 | 전압 조절기 |
