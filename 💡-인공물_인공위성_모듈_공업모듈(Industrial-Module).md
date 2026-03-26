@@ -3,14 +3,14 @@
 <img width="480" height="269" alt="image" src="https://github.com/user-attachments/assets/b88f9739-8195-4d34-9632-f2f76231b438" />
 
 개별 공업모듈에 대한 열람은 하단 문서를 참고
-| 1 | 2 | 3 | 4 |
+| [1](https://github.com/TeamCOZI/Spacial-Delivery/wiki/%F0%9F%92%A1-%EC%9D%B8%EA%B3%B5%EB%AC%BC_%EC%9D%B8%EA%B3%B5%EC%9C%84%EC%84%B1_%EB%AA%A8%EB%93%88_%EA%B3%B5%EC%97%85%EB%AA%A8%EB%93%88_1) | 2 | 3 | 4 |
 | :---: | :---: | :---: | :---: |
-| 가열기 | 조립기 | 제조기 | 병합기 |
-| 냉각기 | 정밀조립기 | 정밀제조기 |  |
-| 정련기 | 혼합기 | 합성반응기 |  |
-| 가공기 | 반응기 | 합성용해기 |  |
-| 성형기 | 용해기 |  |  |
-| 정제기 |  |  |  |
+| [가열기](https://github.com/TeamCOZI/Spacial-Delivery/wiki/%F0%9F%92%A1-%EC%9D%B8%EA%B3%B5%EB%AC%BC_%EC%9D%B8%EA%B3%B5%EC%9C%84%EC%84%B1_%EB%AA%A8%EB%93%88_%EA%B3%B5%EC%97%85%EB%AA%A8%EB%93%88_1#%EA%B0%80%EC%97%B4%EA%B8%B0furnace) | 조립기 | 제조기 | 병합기 |
+| [냉각기](https://github.com/TeamCOZI/Spacial-Delivery/wiki/%F0%9F%92%A1-%EC%9D%B8%EA%B3%B5%EB%AC%BC_%EC%9D%B8%EA%B3%B5%EC%9C%84%EC%84%B1_%EB%AA%A8%EB%93%88_%EA%B3%B5%EC%97%85%EB%AA%A8%EB%93%88_1#%EB%83%89%EA%B0%81%EA%B8%B0chiller) | 정밀조립기 | 정밀제조기 |  |
+| [정련기](https://github.com/TeamCOZI/Spacial-Delivery/wiki/%F0%9F%92%A1-%EC%9D%B8%EA%B3%B5%EB%AC%BC_%EC%9D%B8%EA%B3%B5%EC%9C%84%EC%84%B1_%EB%AA%A8%EB%93%88_%EA%B3%B5%EC%97%85%EB%AA%A8%EB%93%88_1#%EC%A0%95%EB%A0%A8%EA%B8%B0refiner) | 혼합기 | 합성반응기 |  |
+| [가공기](https://github.com/TeamCOZI/Spacial-Delivery/wiki/%F0%9F%92%A1-%EC%9D%B8%EA%B3%B5%EB%AC%BC_%EC%9D%B8%EA%B3%B5%EC%9C%84%EC%84%B1_%EB%AA%A8%EB%93%88_%EA%B3%B5%EC%97%85%EB%AA%A8%EB%93%88_1#%EA%B0%80%EA%B3%B5%EA%B8%B0processor) | 반응기 | 합성용해기 |  |
+| [성형기](https://github.com/TeamCOZI/Spacial-Delivery/wiki/%F0%9F%92%A1-%EC%9D%B8%EA%B3%B5%EB%AC%BC_%EC%9D%B8%EA%B3%B5%EC%9C%84%EC%84%B1_%EB%AA%A8%EB%93%88_%EA%B3%B5%EC%97%85%EB%AA%A8%EB%93%88_1#%EC%84%B1%ED%98%95%EA%B8%B0molder) | 용해기 |  |  |
+| [정제기](https://github.com/TeamCOZI/Spacial-Delivery/wiki/%F0%9F%92%A1-%EC%9D%B8%EA%B3%B5%EB%AC%BC_%EC%9D%B8%EA%B3%B5%EC%9C%84%EC%84%B1_%EB%AA%A8%EB%93%88_%EA%B3%B5%EC%97%85%EB%AA%A8%EB%93%88_1#%EC%A0%95%EC%A0%9C%EA%B8%B0purifier) |  |  |  |
 
 
 <br><br>
