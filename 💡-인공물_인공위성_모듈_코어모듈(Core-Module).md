@@ -144,3 +144,51 @@
   - 제작이 완료된 결과물은 코어 물류 허브로 저장됨
 
 <br><br>
+
+## 코어 연료 교반기(Core Fuel Agitator)
+연료, 촉매 등을 섞어 아이템을 제작
+
+<img width="203" height="204" alt="image" src="https://github.com/user-attachments/assets/28c39fdc-7bac-470c-a42c-eac0b8b26c65" />
+
+<br>
+
+### UI
+
+<img width="705" height="416" alt="image" src="https://github.com/user-attachments/assets/f5b602ba-f00c-45b1-8a2a-c8724deadf27" />
+
+<br>
+
+### 코어 연료 교반기 변수
+
+**인공물 변수**
+- Scale : 2*2
+- Mass : 400
+- Durability : 400
+
+**모듈 변수**
+- Color : 0, 63, 35, 255
+- PowerConsumption : 0
+- PowerGeneration : 0
+- PowerCapacity : 0
+- CraftRecipe : 강화판 4, 탱크 4, 회전자 4
+
+
+<br>
+
+### 코어 연료 교반기 기능
+- 연료 교반
+  - 연료, 촉매, 고급촉매 계열 아이템을 섞어 합성연료를 제작함
+  - 진행과정은 다음과 같음
+    - 코어 물류 허브 Capacity에서 교반할 아이템들을 선택
+    - 각 아이템별 수량을 결정
+    - 제조할 갯수(Default : 1)를 설정하고 제조 버튼 입력
+    - 제작된 아이템이 OutputCapacity내에 표기, 실제로는 코어 물류 허브로 바로 저장
+  - 합성연료의 계산식
+    - 연료 : 기본적인 연료. +n만큼 추진력을 더함. 넣은 갯수를 a라 가정할 시 +n*a으로 계산
+    - 촉매 : 연료에 배율을 더해주는 아이템. 연료 추진력을 *n만큼 증가시킴. *n*a로 계산
+    - 고급촉매 : 촉매 처리된 연료에 배율을 더해주는 아이템. 연료 추진력을 *n만큼 증가시킴. *n^a로 계산
+    - 예시
+      - 추진력이 1인 연료 3개, 배율이 2인 촉매 3개, 배율이 2인 촉매 3개
+      - 교반식 : (1*3)*(2*3)*(2^3) = 144
+
+<br><br>
