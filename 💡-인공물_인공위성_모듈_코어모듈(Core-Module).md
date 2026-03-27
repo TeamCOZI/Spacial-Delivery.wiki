@@ -2,84 +2,6 @@
 
 <img width="734" height="284" alt="image" src="https://github.com/user-attachments/assets/7baf6167-7181-4fd2-8575-441cfc1d0ffa" />
 
-개별 코어모듈에 대한 열람은 하단 문서를 참고
-| 1 | 2 | 3 |
-| :---: | :---: | :---: |
-| 코어 물류 허브 | 코어 전력소 | 코어 연구소 |
-
-<br><br>
-
-## 부모 변수 및 기능
-### 인공물
-<details>
-<summary>인공물 변수</summary>
-<div markdown="1">
-
-- Scale : 타일맵 상의 크기(Default : 1*1)
-- Mass : 인공물의 무게(Default : 100)
-- Durability : 인공물의 내구도(Default : 100)
-
-</div>
-</details>
-
-<details>
-<summary>인공물 기능</summary>
-<div markdown="1">
-
-- 중력 작용
-  - Core와 Core에 연결된 모듈을 제외한 인공물은 중력의 영향을 받음
-  - 중력 영향은 Mass에 비례하여 더 강하게 영향을 받음
-- 내구도와 파괴
-  - 인공물이 다른 오브젝트(인공물, 운석 등)에 접촉하였을 때 Durability가 감소함
-  - 인공물이 천체에 직접 충돌할 경우, 남은 Durability와 무관하게 0으로 소진됨
-  - Durability가 0으로 소진되면 해당 인공물은 파괴됨
-  - 수리 기능이 추가될 예정이므로 확장성을 염두해둘 것
-
-</div>
-</details>
-
-<br>
-
-### 모듈
-
-<details>
-<summary>모듈 변수</summary>
-<div markdown="1">
-
-- PowerConsumption : 초당 소모하는 전력량(Default : 10)
-- PowerGeneration : 초당 생산하는 전력량(Default : 100)
-- PowerCapacity : 전력을 저장할 수 있는 최대량(Default : 1000)
-- CraftRecipe : 해당 모듈을 제작하는데 필요한 재료 아이템의 종류와 갯수(Default : Territe 5)
-
-</div>
-</details>
-
-<details>
-<summary>모듈 기능</summary>
-<div markdown="1">
-
-- 모듈 설치
-  - 코어 주위에는 공업 모듈과 전력 모듈, 물류 모듈을 설치할 수 있음
-  - 설치할 수 있는 범위는 코어의 OuterTileScale의 값을 따라감
-  - 코어 내부에는 코어 모듈을 설치할 수 있음
-  - 설치할 수 있는 범위는 코어의 InnerTileScale의 값을 따라감
-- 모듈 삭제
-  - 설치한 모듈은 삭제할 수 있음
-  - 모듈 삭제 시 모듈의 CraftRecipe와 InputCapacity, OutputCapacity, Capacity 내의 아이템을 코어 물류 허브로 이동함
-- 모듈 이동
-  - 설치한 모듈은 이동할 수 있음
-  - 모듈이 이동될 위치는 고스트로 표현되며 이동하기 전까지 원위치의 모듈은 정상작동함
-- 모듈 복제
-  - 설치한 모듈은 복제할 수 있음
-  - 모듈이 복제될 위치는 고스트로 표현됨
-  - 복제할 모듈의 CraftRecipe가 부족한 경우 고스트 상태로 설치되며 재료를 투입하기 전까지 작동하지 않음
-  - 모듈 복제는 InputCapacity, OutputCapacity, Capacity 내의 아이템을 복제하지 않음
-
-</div>
-</details>
-
-<br><br>
-
 ### 코어 모듈 변수
 - 공통된 변수가 없음
 
@@ -87,3 +9,138 @@
 - 코어 내부 설치
   - 코어 모듈은 코어 내부에서만 설치할 수 있음
   - 코어 모듈의 설치 공간은 코어의 InnerTileScale로 결정됨
+
+<br>
+
+## 코어 물류 허브(Core Logistics Hub)
+아이템 별 저장량, 생산/소비 통계를 확인할 수 있는 코어모듈
+
+<img width="324" height="324" alt="image" src="https://github.com/user-attachments/assets/eda465b4-c78f-4b14-ba24-720425a998c3" />
+
+<br>
+
+### UI
+
+<img width="607" height="400" alt="image" src="https://github.com/user-attachments/assets/31509070-f33f-4a12-9181-da70910f64d2" />
+
+<br>
+
+### 코어 물류 허브 변수
+
+**인공물 변수**
+- Scale : 3*3
+- Mass : 900
+- Durability : 900
+
+**모듈 변수**
+- Color : 127, 145, 255, 255
+- PowerConsumption : 0
+- PowerGeneration : 0
+- PowerCapacity : 0
+- CraftRecipe : 기본 탑재
+
+**코어 물류 허브 변수**
+- Capacity : 50
+
+<br>
+
+### 코어 물류 허브 기능
+- 아이템 저장
+  - 특정 조건을 충족한 아이템은 코어 물류 허브의 Capacity 내로 저장됨
+  - 코어 물류 허브에 저장될 수 있는 아이템 조건은 아래와 같음
+    - 코어 정거장에서 전송된 아이템
+    - 코어 엘리베이터에서 전송된 아이템
+    - 저장고 모듈에서 전송된 아이템
+    - 모듈 삭제를 통해 회수된 아이템
+  - 코어 물류 허브의 Capacity는 아이템 스택 최대 수량이 9999임
+    - 예시 : 테라이트 액상의 최대 중첩 가능 수량은 50개이나, 코어 물류 허브에 저장 시 9999까지 저장 가능
+- 아이템 통계
+  - 코어 물류 허브 내 아이템을 클릭하면 해당 아이템에 대한 생산/소비 통계를 조회할 수 있음
+
+<br><br>
+
+## 코어 전력소(Core Power Control)
+전력을 생산하고 저장하며 인공위성 전체의 전력 통계를 확인할 수 있는 코어모듈
+
+<img width="324" height="324" alt="image" src="https://github.com/user-attachments/assets/5e458028-baff-4c07-a1f8-747a98152cfc" />
+
+<br>
+
+### UI
+
+<img width="404" height="404" alt="image" src="https://github.com/user-attachments/assets/7a7042f9-2657-4862-91fa-2d2571b0d4f6" />
+
+<br>
+
+### 코어 전력소 변수
+
+**인공물 변수**
+- Scale : 3*3
+- Mass : 900
+- Durability : 900
+
+**모듈 변수**
+- Color : 244, 255, 0, 255
+- PowerConsumption : 0
+- PowerGeneration : 500
+- PowerCapacity : 1000
+- CraftRecipe : 기본 탑재
+
+**코어 물류 허브 변수**
+- Capacity : 50
+
+<br>
+
+### 코어 전력소 기능
+- 전력 생산
+  - 코어 전력소는 제약 없이 PowerGeneration만큼의 전력을 생산할 수 있음
+- 전력 저장
+  - 코어 전력소는 제약 없이 PowerCapacity만큼의 전력을 저장할 수 있음
+- 전력 통계
+  - 코어 전력소는 전력 생산/소비에 대한 통계를 확인할 수 있음
+
+<br><br>
+
+## 코어 제작소(Core Fabricator)
+아이템을 소모하여 설비를 제작할 수 있는 코어모듈
+소형, 중형, 대형, 병합으로 나뉨
+
+<img width="351" height="291" alt="image" src="https://github.com/user-attachments/assets/68f4e6be-8c28-4dca-9366-95ea04ed2bbb" />
+
+<br>
+
+### UI
+
+<img width="632" height="407" alt="image" src="https://github.com/user-attachments/assets/ef73025f-dc72-4f7f-a1ea-5c495898b6ee" />
+
+<br>
+
+### 코어 제작소 변수
+
+**인공물 변수**
+- Scale : 1*1 / 1*2 / 1*3 / 1*4
+- Mass : 100 / 200 / 300 / 400
+- Durability : 100 / 200 / 300 / 400
+
+**모듈 변수**
+- Color : 0, 67, 170, 255
+- PowerConsumption : 0
+- PowerGeneration : 0
+- PowerCapacity : 0
+- CraftRecipe : 
+<img width="1398" height="92" alt="image" src="https://github.com/user-attachments/assets/667dd3a5-6964-443d-9d77-5dd148e9ebd3" />
+
+<br>
+
+### 코어 제작소 기능
+- 레시피 조회
+  - 병합 제작소에서 만들 수 있는 레시피를 조회할 수 있음
+  - 코어 물류 허브에 레시피 재료가 충분할 경우에만 제작 가능
+- 제작
+  - 제작할 갯수를 정하고 제작을 진행
+  - 제작은 레시피마다 제작 시간이 존재하고 제작이 완료되면 결과물 산출
+  - 제작을 자동화할 수 있으며 자동화 시 수동으로 정지할 때까지 제작 진행
+  - 자동화된 상태에서 재료가 소진될 시 다시 보충될 때까지 일시정지함
+  - 제작이 완료된 결과물은 코어 물류 허브로 저장됨
+
+<br><br>
