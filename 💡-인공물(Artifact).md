@@ -5,8 +5,8 @@
 
 | [인공위성](https://github.com/TeamCOZI/Spacial-Delivery/wiki/%F0%9F%92%A1-%EC%9D%B8%EA%B3%B5%EB%AC%BC_%EC%9D%B8%EA%B3%B5%EC%9C%84%EC%84%B1(Artificial-Satellite)) | 설비 |
 | :-------------: | :-------------: |
-| [모듈](https://github.com/TeamCOZI/Spacial-Delivery/wiki/%F0%9F%92%A1-%EC%9D%B8%EA%B3%B5%EB%AC%BC_%EC%9D%B8%EA%B3%B5%EC%9C%84%EC%84%B1_%EB%AA%A8%EB%93%88(Module)) | 개척 설비  |
-| [코어](https://github.com/TeamCOZI/Spacial-Delivery/wiki/%F0%9F%92%A1-%EC%9D%B8%EA%B3%B5%EB%AC%BC_%EC%9D%B8%EA%B3%B5%EC%9C%84%EC%84%B1_%EC%BD%94%EC%96%B4(Core)) | 우주설비  |
+| [모듈](https://github.com/TeamCOZI/Spacial-Delivery/wiki/%F0%9F%92%A1-%EC%9D%B8%EA%B3%B5%EB%AC%BC_%EC%9D%B8%EA%B3%B5%EC%9C%84%EC%84%B1_%EB%AA%A8%EB%93%88(Module)) | 개척설비  |
+| [코어](https://github.com/TeamCOZI/Spacial-Delivery/wiki/%F0%9F%92%A1-%EC%9D%B8%EA%B3%B5%EB%AC%BC_%EC%9D%B8%EA%B3%B5%EC%9C%84%EC%84%B1_%EC%BD%94%EC%96%B4(Core)) | 운송설비  |
 | [코어 정거장](https://github.com/TeamCOZI/Spacial-Delivery/wiki/%F0%9F%92%A1-%EC%9D%B8%EA%B3%B5%EB%AC%BC_%EC%9D%B8%EA%B3%B5%EC%9C%84%EC%84%B1_%EC%BD%94%EC%96%B4-%EC%A0%95%EA%B1%B0%EC%9E%A5(Core-Station)) |  |
 | [코어 엘리베이터](https://github.com/TeamCOZI/Spacial-Delivery/wiki/%F0%9F%92%A1-%EC%9D%B8%EA%B3%B5%EB%AC%BC_%EC%9D%B8%EA%B3%B5%EC%9C%84%EC%84%B1_%EC%BD%94%EC%96%B4-%EC%97%98%EB%A6%AC%EB%B2%A0%EC%9D%B4%ED%84%B0(Core-Elevator)) |  |
 
@@ -23,7 +23,7 @@
 - 설비(Unit) : 공업 모듈에서 생산한 아이템
   - 개척설비(Pioneer Unit) : 행성을 관리하는데 사용되는 설비
     - 채굴설비(Mining Unit) : 자원을 채굴하는데 사용되는 설비
-  - 우주설비(Space Unit) : 천체 간 이동을 담당하는 설비
+  - 운송설비(Space Unit) : 천체 간 이동을 담당하는 설비
     - 로켓(Rocket) : 일회용으로 사용되는 우주 설비
     - 우주선(Spacecraft) : 재사용할 수 있는 우주 설비
 
